@@ -3,7 +3,7 @@
 Una fila por prueba. Solo incluyo lo que probé en mi Packet Tracer.
 
 | # | Prueba | Comando / acción | Resultado esperado | Resultado obtenido |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | 1 | Troncales y VLAN | `show interfaces trunk` | Native 99/199 y VLAN permitidas | ✅ | 
 | 2 | Vecinos ISP | `show ip eigrp neighbors` / `show ip ospf neighbor` | Todos arriba | ✅ |
 | 3 | Túnel | `ping 2001:1200:EC11:100::2` | Responde | ✅ |
