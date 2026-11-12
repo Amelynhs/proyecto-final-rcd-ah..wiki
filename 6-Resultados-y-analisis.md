@@ -11,12 +11,6 @@ Cada punto es literal de la sección *Resultados y Análisis* del enunciado.
 ### Punto 3: Evalúe el flujo bidireccional de datos generado por la solución seguimiento y localización remota de los empleados dentro de las instalaciones de la empresa desde la aplicación "Tracker App", pasando por la "Tracker Replay" y finalizando, en la aplicación "Tracker Dashboard". Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 **Respuesta:** El flujo de ida es: la Tracker App en PC4 genera cada segundo una trama con el ID del beacon, la posición (X, Y) y el estado de actividad, y la envía por TCP al Relay en el puerto 5000. El Relay la reenvía al Dashboard en PC7 por el puerto 6000. El flujo de vuelta lleva las alertas desde el Dashboard al Relay, que las publica en la web. Probé el flujo completo con las consolas de las tres aplicaciones y comprobé que la alerta se dispara después de 60 s en la zona restringida.
 
-📸 Captura en Simulation con filtro TCP en el puerto 5000
-📸 Captura en Simulation con filtro TCP en el puerto 6000
 
 ### Punto 4: Explique el flujo bidireccional de mensajes SNMP intercambiados entre los dispositivos gestionados desde las diferentes Intranets al utilizar capacidades "get" y "set" sobre una variable MIB de su elección. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
 **Respuesta:** Usé la variable `sysName.0` (OID numérico). Desde PC2 (BOG) el MIB Browser envía un GET al agente de `2001:1200:EA11:20::1`, y el router responde con el nombre del equipo. El SET se hace con tipo OctetString; con BITS, PT devolvía *Bad value*. Desde PC6 (MAD) el flujo es igual hacia el MLSW. Desde un PC guest, el mensaje SNMP es bloqueado por la ACL y el MIB Browser muestra timeout. La respuesta regresa por el mismo camino que la solicitud.
-
-📸 Captura en Simulation con filtro SNMP: GET y respuesta
-📸 Captura en Simulation con filtro SNMP: SET y respuesta
-📸 Captura del intento bloqueado desde guest
