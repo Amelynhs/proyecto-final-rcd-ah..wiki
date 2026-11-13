@@ -9,6 +9,6 @@ y la documentación fueron realizadas por Amelyn.
 
 ## Ayuda externa recibida
 
-La topología base del archivo `PF_RCD_262_Grupo6.pkt` fue hecha con un poco de apoyo de Ethian White.
+La topología base del archivo fue hecha con un poco de apoyo de Ethian White.
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/ddaf768d-3c3f-4b9a-a415-66c5eac09852" />
