@@ -25,7 +25,7 @@ SSH como servicio adicional y una aplicación TCP de seguimiento de empleados (E
 - [12. Anexos](12-Anexos)
 
 ## Entregables
-- Wiki (esta) · Video de 10 min: [[enlace]] · Configuraciones exportadas: ver [página 12](12-Anexos)
+- Wiki (esta) · Video de 10 min: https://youtu.be/NW3qpKFIXys · Configuraciones exportadas: ver [página 12](12-Anexos)
 - Archivo de simulación: `red_vFINAL.pkt` (en `/packet-tracer/`)
 
 <img width="773" height="398" alt="image" src="https://github.com/user-attachments/assets/41fad736-dea4-4d3b-a311-534da1c989f7" />
